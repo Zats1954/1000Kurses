@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    tools:context=".activity.EnterFragment">
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="328dp"
+        android:layout_height="72dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="140dp"
+        android:text="@string/textOnboarding"
+        android:textColor="#F2F2F3"
+        android:textSize="28sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+
+        <LinearLayout
+            android:id="@+id/courses"
+            android:layout_width="538dp"
+            android:layout_height="316dp"
+            android:orientation="vertical"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="244dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <LinearLayout
+                android:id="@+id/line1"
+                android:layout_width="479dp"
+                android:layout_height="52dp"
+                android:orientation="horizontal"
+                android:layout_alignParentStart="true"
+                android:layout_marginStart="29.5dp"
+                android:layout_alignParentTop="true">
+
+                <Button
+                    android:id="@+id/btn1C"
+                    android:layout_width="218dp"
+                    android:layout_height="60dp"
+                    android:text="@string/text_1C"
+                    android:singleLine="true"
+                    android:textAllCaps="false"
+
+                    android:backgroundTint= "#4D32333A" />
+
+                <Button
+                    android:id="@+id/btnRabbitMQ"
+                    android:layout_width="111dp"
+                    android:layout_height="60dp"
+                    android:text="@string/text_RabbitMQ"
+                    android:rotation="-30"
+                    android:singleLine="true"
+                    android:backgroundTint="#56B912"
+                    />
+                <Button
+                    android:id="@+id/btnTraffic"
+                    android:layout_width="100dp"
+                    android:layout_height="60dp"
+                    android:text="@string/text_TRaffic"
+                    android:singleLine="true"
+                    android:textAllCaps="false"
+                    android:backgroundTint= "#4D32333A" />
+
+            </LinearLayout>
+
+
+
+            <LinearLayout
+                android:id="@+id/line2"
+                android:layout_width="479dp"
+                android:layout_height="52dp"
+                android:orientation="horizontal"
+                android:layout_alignParentLeft="true"
+                android:layout_marginLeft="29.5dp"
+                android:layout_alignParentTop="true"
+ >
+
+                <Button
+                    android:id="@+id/btnMarketing"
+                    android:layout_width="180dp"
+                    android:layout_height="60dp"
+                    android:text="@string/text_Marketing"
+                    android:singleLine="true"
+                    android:backgroundTint= "#4D32333A" />
+
+                <Button
+                    android:id="@+id/btnB2B"
+                    android:layout_width="149dp"
+                    android:layout_height="60dp"
+                    android:text="@string/text_B2B"
+                    android:singleLine="true"
+                    android:backgroundTint= "#4D32333A"
+                    />
+                <Button
+                    android:id="@+id/btnGoogle"
+                    android:layout_width="161dp"
+                    android:layout_height="60dp"
+                    android:text="@string/text_Google"
+                    android:singleLine="true"
+                    android:backgroundTint= "#4D32333A" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/line3"
+                android:layout_width="479dp"
+                android:layout_height="52dp"
+                android:orientation="horizontal"
+                android:layout_alignParentLeft="true"
+                android:layout_marginLeft="29.5dp"
+                android:layout_alignParentTop="true"
+                >
+
+                <Button
+                    android:id="@+id/btnUX"
+                    android:layout_width="171dp"
+                    android:layout_height="60dp"
+                    android:text="@string/text_UX"
+                    android:singleLine="true"
+                    android:backgroundTint= "#4D32333A" />
+
+                <Button
+                    android:id="@+id/btnWebAn"
+                    android:layout_width="149dp"
+                    android:layout_height="60dp"
+                    android:text="@string/text_WebAn"
+                    android:singleLine="true"
+                    android:backgroundTint= "#4D32333A"
+                    />
+                <Button
+                    android:id="@+id/btnBigData"
+                    android:layout_width="102dp"
+                    android:layout_height="60dp"
+                    android:text="@string/text_BigData"
+                    android:rotation="30"
+                    android:singleLine="true"
+                    android:backgroundTint="#56B912" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/line4"
+                android:layout_width="479dp"
+                android:layout_height="52dp"
+                android:orientation="horizontal"
+                android:layout_alignParentLeft="true"
+                android:layout_marginLeft="29.5dp"
+                android:layout_alignParentTop="true"
+                >
+
+                <Button
+                    android:id="@+id/btnGame"
+                    android:layout_width="132dp"
+                    android:layout_height="60dp"
+                    android:text="@string/text_Game"
+                    android:singleLine="true"
+                    android:backgroundTint= "#4D32333A" />
+
+                <Button
+                    android:id="@+id/btnWebDsn"
+                    android:layout_width="139dp"
+                    android:layout_height="60dp"
+                    android:text="@string/text_WebDsn"
+                    android:singleLine="true"
+                    android:backgroundTint= "#4D32333A"
+                    />
+                <Button
+                    android:id="@+id/btnCinema"
+                    android:layout_width="120dp"
+                    android:layout_height="60dp"
+                    android:text="@string/text_Cinema"
+                    android:singleLine="true"
+                    android:backgroundTint= "#4D32333A" />
+
+                <Button
+                    android:id="@+id/btnPrompt"
+                    android:layout_width="177dp"
+                    android:layout_height="60dp"
+                    android:text="@string/text_Prompt"
+                    android:singleLine="true"
+                    android:backgroundTint= "#4D32333A" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/line5"
+                android:layout_width="479dp"
+                android:layout_height="52dp"
+                android:orientation="horizontal"
+                android:layout_marginStart="29.5dp"
+                android:layout_alignParentTop="true"
+                >
+
+                <Button
+                    android:id="@+id/btnWebflow"
+                    android:layout_width="113dp"
+                    android:layout_height="60dp"
+                    android:text="@string/text_Webflow"
+                    android:singleLine="true"
+                    android:backgroundTint= "#4D32333A" />
+
+                <Button
+                    android:id="@+id/btnThree"
+                    android:layout_width="100dp"
+                    android:layout_height="60dp"
+                    android:text="@string/text_Three"
+                    android:rotation="-30"
+                    android:singleLine="true"
+                    android:backgroundTint= "#56B912"
+                    />
+                <Button
+                    android:id="@+id/btnParsing"
+                    android:layout_width="115dp"
+                    android:layout_height="60dp"
+                    android:text="@string/text_Parsing"
+                    android:singleLine="true"
+                    android:backgroundTint= "#4D32333A" />
+
+                <Button
+                    android:id="@+id/btnPython"
+                    android:layout_width="177dp"
+                    android:layout_height="60dp"
+                    android:text="@string/text_Python"
+                    android:singleLine="true"
+                    android:backgroundTint= "#4D32333A" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    <Button
+        android:id="@+id/btnNext"
+        android:layout_width="328dp"
+        android:layout_height="40dp"
+        android:backgroundTint="#56B912"
+        android:text="@string/btnNext"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="72dp"
+        android:paddingStart="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+
+
+    <View
+        android:id="@+id/gesture_bar"
+        android:layout_width="108dp"
+        android:layout_height="4dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="16dp"
+        android:background="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

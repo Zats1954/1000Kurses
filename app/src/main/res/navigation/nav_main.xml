@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_main"
+    app:startDestination="@id/enterFragment">
+
+    <fragment android:id="@+id/enterFragment"
+        android:name="ru.zatsoft.b1000kurses.activity.EnterFragment"
+        android:label="fragment_enter"
+        tools:layout="@layout/fragment_enter">
+        <action
+            android:id="@+id/action_enterFragment_to_mainFragment"
+            app:destination="@id/mainFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/mainFragment"
+        android:label="fragment_main"
+        android:name="ru.zatsoft.b1000kurses.activity.MainFragment"
+        app:popUpTo="@id/enterFragment"
+        tools:layout="@layout/fragment_main">
+        <action
+            android:id="@+id/action_mainFragment_to_favoriteFragment"
+            app:destination="@id/favoriteFragment"/>
+        <action android:id="@+id/action_mainFragment_to_accountFragment"
+            app:destination="@id/accountFragment"/>
+        <action android:id="@+id/action_mainFragment_to_courseFragment"
+            app:destination="@id/courseFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/favoriteFragment"
+        android:name="ru.zatsoft.b1000kurses.activity.FavoriteFragment"
+        android:label="fragment_favorite"
+        app:popUpTo="@id/mainFragment"
+        tools:layout="@layout/fragment_favorite">
+    <action
+        android:id="@+id/action_favoriteFragment_to_mainFragment"
+        app:destination="@id/mainFragment"/>
+    <action android:id="@+id/action_favoriteFragment_to_accountFragment"
+        app:destination="@id/accountFragment"/>
+        </fragment>
+
+    <fragment
+        android:id="@+id/accountFragment"
+        android:name="ru.zatsoft.b1000kurses.activity.AccountFragment"
+        android:label="fragment_account"
+        app:popUpTo="@id/mainFragment"
+        tools:layout="@layout/fragment_account">
+    <action
+        android:id="@+id/action_accountFragment_to_mainFragment"
+        app:destination="@id/mainFragment"/>
+    <action android:id="@+id/action_accountFragment_to_favoriteFragment"
+        app:destination="@id/favoriteFragment"/>
+        </fragment>
+
+    <fragment
+        android:id="@+id/courseFragment"
+        android:name="ru.zatsoft.b1000kurses.activity.CourseFragment"
+        android:label="fragment_course"
+        app:popUpTo="@id/mainFragment"
+        tools:layout="@layout/fragment_course"/>
+    <action
+        android:id="@+id/action_courseFragment_to_mainFragment"
+        app:destination="@id/mainFragment"
+        app:popUpTo="@id/mainFragment" />
+
+</navigation>

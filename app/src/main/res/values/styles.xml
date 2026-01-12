@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="title">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textColor">#F2F2F3</item>
+</style>
+
+</resources>

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!--  Cover of Top section    -->
+        <FrameLayout
+            android:layout_width="328dp"
+            android:layout_height="140dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@+id/imgCard"
+                android:layout_width="328dp"
+                android:layout_height="328dp"
+                android:contentDescription="@string/card_image"
+                android:scaleType="centerCrop"
+                android:src="@drawable/image1" />
+
+            <!--  info of Top section    -->
+            <LinearLayout
+                android:layout_width="146dp"
+                android:layout_height="22dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="110dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tvRate"
+                    android:layout_width="36dp"
+                    android:layout_height="16dp"
+                    android:layout_marginStart="2dp"
+                    android:background="@drawable/bookmark_rounded"
+                    android:paddingStart="4dp"
+                    android:paddingEnd="4dp"
+                    android:textSize="11sp"
+                    app:drawableLeftCompat="@drawable/star_fill_"
+                    tools:text=" 4.9" />
+
+                <TextView
+                    android:id="@+id/tvDate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="16dp"
+                    android:layout_marginStart="4dp"
+                    android:background="@drawable/bookmark_rounded"
+                    android:paddingStart="6dp"
+                    android:paddingEnd="4dp"
+                    android:textSize="11sp"
+                    tools:text="24 января 2026" />
+
+            </LinearLayout>
+
+            <!--  bookmark of Top section    -->
+            <ImageButton
+                android:id="@+id/btnBookmark"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="end"
+                android:layout_marginEnd="4dp"
+                android:background="@drawable/bookmark_rounded"
+                android:contentDescription="@string/text_bookmark"
+                android:scaleX="0.5"
+                android:scaleY="0.5"
+                android:src="@drawable/bookmark" />
+        </FrameLayout>
+
+        <!--  Bottom section    -->
+        <LinearLayout
+            android:id="@+id/llBottom"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="155dp"
+            android:layout_marginBottom="10dp"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <!--  Title of Bottom section    -->
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                tools:text="Java разработчик\n" />
+
+            <!--  Title of Bottom section Info   -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!--  Title of Bottom section Info Description  -->
+                <TextView
+                    android:id="@+id/tvContent"
+                    android:layout_width="match_parent"
+                    android:layout_height="32dp"
+                    android:layout_marginBottom="5dp"
+                    android:alpha="0.7"
+                    android:ellipsize="end"
+                    android:lines="2"
+                    android:scrollHorizontally="true"
+                    android:textSize="12sp"
+                    tools:text="Освойте backend-разработку \nи программирование на Java, фреймворки Spring и Maven" />
+
+                <!--  Title of Bottom section Info Price  -->
+                <TextView
+                    android:id="@+id/tvPrice"
+                    android:layout_width="wrap_content"
+                    android:layout_height="20dp"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    tools:text="999 Р" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!--   Button more   -->
+        <Button
+            android:id="@+id/btnDetails"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="220dp"
+            android:layout_marginTop="220dp"
+            android:background="#00000000"
+            android:drawableEnd="@drawable/arrow_right_short_fill"
+            android:text="@string/text_details"
+            android:textColor="#00ff00"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

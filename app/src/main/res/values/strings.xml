@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">B1000Kurses</string>
+    <string name="title">Вход</string>
+    <string name="email">Email</string>
+    <string name="emailExample">example@gmail.com</string>
+    <string name="passExample">Введите пароль</string>
+    <string name="password">Пароль</string>
+    <string name="textEnterFrame">Вход</string>
+    <string name="btnEnterExample">Вход</string>
+    <string name="btnEnter">Вход</string>
+    <string name="textReg">Нету аккаунта? <font color='#12B956'> Регистрация </font></string>
+    <string name="textLostPass">Забыл пароль</string>
+    <string name="textRegistrationFrame">Регистрация</string>
+    <string name="pass2Example">Введите пароль ещё раз</string>
+    <string name="password2">Повторить пароль</string>
+    <string name="textEnter">Уже есть аккаунт? <font color='#12B956'> Войти </font></string>
+    <string name="textOnboarding">Тысячи курсов\nв одном месте</string>
+    <string name="text_1C">1С Администрирование</string>
+    <string name="text_RabbitMQ">RabbitMQ</string>
+    <string name="text_TRaffic">Трафик</string>
+    <string name="text_Marketing">Контент маркетинг</string>
+    <string name="text_B2B">B2B маркетинг</string>
+    <string name="text_Google">Google Аналитика</string>
+    <string name="text_UX">UX исследователь</string>
+    <string name="text_WebAn">Веб-аналитика</string>
+    <string name="text_BigData">Big Data</string>
+    <string name="text_Game">Геймдизайн</string>
+    <string name="text_WebDsn">Веб-дизайн</string>
+    <string name="text_Cinema">Cinema 4D</string>
+    <string name="text_Prompt">Промпт инженеринг</string>
+    <string name="text_Webflow">Webflow</string>
+    <string name="text_Three">Three.js</string>
+    <string name="text_Parsing">Парсинг</string>
+    <string name="text_Python">Python-разработка</string>
+    <string name="btnNext">Продолжить</string>
+    <string name="card_image">card Image</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="text_account">Аккаунт</string>
+    <string name="text_bookmark">Избранное</string>
+    <string name="text_main">Главная</string>
+    <string name="text_details">Подробнее</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title">Вход</string>
+    <string name="btnEnter">Вход</string>
+    <string name="textOnboarding">n</string>
+    <string name="text_Prompt">Промпт инженеринг</string>
+</resources>
